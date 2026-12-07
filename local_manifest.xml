@@ -70,8 +70,5 @@
 
 <!-- Add-on -->
 <project path="packages/apps/KProfiles" name="AxionAOSP-devices/android_packages_apps_KProfiles" remote="github" revision="axion" />
-
-<!-- Lineage Priv Keys -->
-<project name="android_vendor_lineage-priv_keys" path="vendor/lineage-priv/keys" remote="tnf" revision="lineage-23.2" />
     
 </manifest>
