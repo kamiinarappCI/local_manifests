@@ -72,6 +72,8 @@
 <!-- Add-on -->
 <project path="packages/apps/KProfiles" name="AxionAOSP-devices/android_packages_apps_KProfiles" remote="github" revision="axion" />
 
-
+<!-- Lineage Priv Keys -->
+<project name="kamiina-keys" path="vendor/lineage-priv/keys" remote="kamiinarapp" revision="main" />
+    
     
 </manifest>
