@@ -1,7 +1,7 @@
 Simple clone
 
 ```
-git clone --depth=1 https://github.com/topnotchfreaks/local_manifests .repo/local_manifests
+git clone --depth=1 https://github.com/koyanagikahoCI/android_device_xiaomi_malachite.git .repo/local_manifests/malachite.xml
 ```
 Then
 ```
